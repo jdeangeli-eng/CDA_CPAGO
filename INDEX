@@ -77,7 +77,7 @@
             <span class="inline-flex items-center gap-1.5 bg-white/20 px-2.5 py-0.5 rounded-full text-white text-xs font-extrabold uppercase tracking-wide">
                 <i class="fa-solid fa-fire text-yellow-300"></i> Beneficio de Inscripción
             </span>
-            <span>Inscribiéndote antes del <strong>15/08</strong> accedes al <strong>100% de bonificación en la Matrícula</strong> (ahorrás $50.000.-)</span>
+            <span>Inscribiéndote antes del <strong>18/08</strong> accedes al <strong>100% de bonificación en la Matrícula</strong> (ahorrás $50.000.-)</span>
             <a href="#inscripcion" 
                class="underline hover:text-amber-200 font-extrabold sm:ml-2 flex items-center gap-1 transition-colors">
                Inscribirme ahora <i class="fa-solid fa-arrow-right text-xs"></i>
@@ -772,7 +772,7 @@
                 <!-- Option 1: Cash Transfer (Best Value) -->
                 <div class="bg-slate-800/90 rounded-2xl p-8 border-2 border-brand-cyan shadow-2xl relative flex flex-col justify-between transform hover:-translate-y-1 transition-all">
                     <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-brand-cyan text-brand-darkBlue font-black text-xs px-4 py-1 rounded-full uppercase tracking-wider shadow-md">
-                        Ahorro Máximo (-26% OFF)
+                        Ahorro Máximo (-29% OFF)
                     </div>
                     <div>
                         <div class="text-center pb-6 border-b border-slate-700">
@@ -780,7 +780,7 @@
                             <div class="text-4xl font-extrabold text-white mt-2">$ 607.543<span class="text-sm font-normal text-slate-400">.-</span></div>
                             <p class="text-xs text-slate-300 mt-1">Abonando mediante transferencia bancaria</p>
                             <span class="inline-block mt-3 bg-emerald-500/20 text-emerald-400 text-xs font-extrabold px-3 py-1 rounded-full border border-emerald-500/30">
-                                Incluye -26% Descuento Especial
+                                Incluye -29% Descuento Especial
                             </span>
                         </div>
                         <ul class="py-6 space-y-3 text-xs text-slate-300">
@@ -798,11 +798,7 @@
                             </li>
                         </ul>
                     </div>
-                    <a href="https://wa.me/5493516573170?text=Hola%20Jorge,%20quiero%20abonar%20la%20Certificación%20en%20Data%20Analytics%20por%20transferencia%20($607.543)" 
-                       target="_blank" 
-                       class="w-full bg-brand-cyan hover:bg-cyan-600 text-brand-darkBlue font-bold py-3.5 px-4 rounded-xl text-center text-sm transition-colors block shadow-lg">
-                       Aprovechar Contado con Jorge
-                    </a>
+                    
                 </div>
 
                 <!-- Option 2: 6 Interest Free Installments -->
@@ -810,8 +806,8 @@
                     <div>
                         <div class="text-center pb-6 border-b border-slate-700">
                             <span class="text-xs font-bold text-slate-400 uppercase tracking-wider">Financiación en Cuotas</span>
-                            <div class="text-4xl font-extrabold text-white mt-2">12x $ 82.520<span class="text-sm font-normal text-slate-400">.-</span></div>
-                            <p class="text-xs text-slate-300 mt-1">O en 6 Cuotas Fijas sin interés con Tarjeta</p>
+                            <div class="text-4xl font-extrabold text-white mt-2">12 x $ 82.520<span class="text-sm font-normal text-slate-400">.-</span></div>
+                            <p class="text-xs text-slate-300 mt-1">12 Cuotas Fijas sin interés con Tarjeta</p>
                             <span class="inline-block mt-3 bg-blue-500/20 text-blue-300 text-xs font-extrabold px-3 py-1 rounded-full border border-blue-500/30">
                                 Sin Interés con Tarjeta
                             </span>
@@ -831,11 +827,7 @@
                             </li>
                         </ul>
                     </div>
-                    <a href="https://wa.me/5493516573170?text=Hola%20Jorge,%20quiero%20información%20sobre%20el%20pago%20en%206%20cuotas%20sin%20interés%20de%20Data%20Analytics" 
-                       target="_blank" 
-                       class="w-full bg-brand-blue hover:bg-brand-navy text-white font-bold py-3.5 px-4 rounded-xl text-center text-sm transition-colors block border border-white/20">
-                       Inscribirme en Cuotas
-                    </a>
+                    
                 </div>
 
                 <!-- Regular Value & Matricula Promo summary card -->
@@ -866,7 +858,7 @@
                            target="_blank" 
                            class="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-3.5 px-4 rounded-xl text-center text-sm transition-colors flex items-center justify-center gap-2">
                             <i class="fa-brands fa-whatsapp"></i>
-                            <span>Consultar Promoción con Jorge</span>
+                            <span>Consultar otras opciones de pago</span>
                         </a>
                     </div>
                 </div>
@@ -905,10 +897,14 @@
                             <input type="tel" id="form-phone" required placeholder="+54 9 351..." oninput="updateLivePreview()" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-cyan bg-slate-50">
                         </div>
                         <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">DNI / Pasaporte *</label>
+                            <input type="text" id="document" required placeholder="12345678..." oninput="updateLivePreview()" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-cyan bg-slate-50">
+                        </div>
+                        <div>
                             <label class="block text-xs font-bold text-slate-700 mb-1">Modalidad de Inversión Elegida *</label>
                             <select id="form-payment" onchange="updateLivePreview()" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-cyan bg-slate-50 font-medium">
-                                <option value="Transferencia Contado ($607.543 - 26% OFF)">Transferencia Contado ($607.543 - 26% OFF)</option>
-                                <option value="6 Cuotas Sin Interés / 12x $82.520">6 Cuotas Sin Interés / 12x $82.520</option>
+                                <option value="Transferencia Contado ($607.543 - 26% OFF)">Transferencia Contado $607.543.- (- 29% OFF)</option>
+                                <option value="12x $82.520"> 12 cuotas sin interés x $82.520.-</option>
                                 <option value="Facturación a Empresa / Convenio Corporativo">Facturación a Empresa / Convenio Corporativo</option>
                             </select>
                         </div>
@@ -1202,7 +1198,7 @@
                         <i class="fa-solid fa-chevron-down text-xs text-slate-400 group-open:rotate-180 transition-transform"></i>
                     </summary>
                     <p class="mt-3 text-sm text-slate-600 leading-relaxed">
-                        Puedes abonar <strong>$607.543.- en un pago único por transferencia</strong> (-26% OFF exclusivo) o financiarlo en <strong>6 cuotas sin interés o 12 cuotas fijas</strong> con tarjeta de crédito. Además, inscribiéndote antes del 15/08, la matrícula de $50.000 queda 100% bonificada.
+                        Puedes abonar <strong>$607.543.- en un pago único por transferencia</strong> (-29% OFF exclusivo) o financiarlo en <strong> 12 cuotas fijas sin interés</strong> con tarjeta de crédito. Además, accedés a la matrícula de $50.000.-, 100% bonificada.
                     </p>
                 </details>
 
